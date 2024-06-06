@@ -56,4 +56,42 @@ Este software, desarrollado y distribuido bajo licencia GPLv2, combina un visor 
 ![image](https://github.com/lazarocgc/LTSP-PI/assets/171928160/55af921d-af3c-4254-8f08-452b84b6421e)
 
 ## 3.2.4. X Windows
+X-Windows proporciona una interfaz gráfica de usuario (GUI) para el sistema operativo Linux, similar a Windows de Microsoft. Ofrece una variedad de características, incluyendo administración de ventanas, funcionalidad de botones y menús, y capacidades gráficas que hacen de Linux una plataforma viable para aplicaciones de ingeniería y diseño. 
 
+X-Windows se compone de dos elementos principales: el servidor X, que es responsable de mostrar visualmente los elementos en la pantalla independientemente del sistema operativo, y el administrador de ventanas, que gestiona la apariencia, creación y ubicación de las ventanas en la pantalla. Esta arquitectura cliente-servidor permite a X-Windows distribuir recursos de procesamiento de acuerdo con el paradigma de computación cliente-servidor, donde el servidor proporciona acceso al teclado, el mouse y la pantalla, mientras que las aplicaciones toman estos recursos para interactuar con los usuarios.
+
+## Ventajas:
+* Una de las ventajas clave de X-Windows es su total independencia entre el sistema operativo y el entorno gráfico.
+* El sistema gráfico es más veloz
+
+## Desventajas:
+* El entorno gráfico experimenta un rendimiento más lento en comparación con otros sistemas gráficos que integran procesamiento de gráficos en el núcleo.
+* Se hace un gasto innecesario de recursos, aun sin usar ninguna aplicación, y es más propensa a fallos del sistema debidos a errores en el apartado gráfico
+
+![image](https://github.com/lazarocgc/LTSP-PI/assets/171928160/641209c2-913d-4829-bffd-726772c17690)
+
+Las soluciones actuales mencionadas anteriormente tienen un inconveniente común, ya que requieren un sistema operativo instalado localmente para acceder a sesiones remotas en otra computadora. Por tanto, estas soluciones no son viables para un PC con especificaciones limitadas, ya que no son compatibles con los sistemas operativos modernos y, aunque lo fueran, serían demasiado lentas.
+
+## 3.2.5 Thinstation
+
+Thinstation es una implementación de sistema operativo Linux liviana y de código abierto que puede ejecutarse en hardware de PC estándar x86 de 32 bits. Puede arrancar directamente desde la red a través de PXE o Etherboot desde un servidor TFTP, o desde dispositivos locales como discos duros, unidades flash, unidades USB y CD/DVD. El requisito mínimo de hardware es una CPU de clase Pentium y la cantidad de RAM requerida depende del uso previsto, y suele oscilar entre 32 y 128 MB. Thinstation se diferencia del Linux Terminal Server Project (LTSP) en que es independiente del Network File System (NFS), aunque el soporte NFS también está disponible y admite servidores que no son Linux, como Microsoft Windows y Citrix, mientras que LTSP está integrado. con varias distribuciones de Linux.
+
+## Ventajas:
+
+* No necesita de sistema operativo instalado en disco duro local.
+* Bajo costo en equipos, un cliente cuesta alrededor de 100€.
+* Soporta servidores no Linux tales como Microsoft Windows y Citrix
+* Facilidad de mantenimiento
+* Bajo costo de energía
+* Estabilidad y seguridad
+* Es gratuita.
+
+## Desventajas:
+
+* Punto critico, si el servidor falla, falla todo.
+* Solución valida únicamente para usuarios con pocas necesidades de procesamiento (p.ej. ofimática y navegación web)
+* Para escalar hay que a ̃nadir servidores (o virtualizar)
+* Limitaciones para audio y vídeo sincronizado
+* Sobrecarga de la red
+
+![image](https://github.com/lazarocgc/LTSP-PI/assets/171928160/29cbe8c7-2cc5-4976-86d8-59f5640d579f)
