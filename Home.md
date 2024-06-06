@@ -4,6 +4,6 @@ En la siguiente wiki podrás encontrar toda la información relacionada al Proye
 
 Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
-1. [Documentación del Proyecto](---)
+1. [Documentación del Proyecto](https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI)
 2. [Documentación oficial](https://ltsp.org/)
 3. [Presentación](PDF)
