@@ -1,1 +1,4 @@
-[Realizado por Lázaro Cardenete García Creus y Gema Gómez Salmerón - 3º OPD ASIR](https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI#realizado-por-l%C3%A1zaro-cardenete-garc%C3%ADa-creus-y-gema-g%C3%B3mez-salmer%C3%B3n---3%C2%BA-opd-asir)
+Proyecto Integrado LTSP de 3ºOPD ASIR del IES-Zaidín Vergeles (https://www.ieszaidinvergeles.org/)
+
+[@lazarocgc](https://github.com/lazarocgc)
+[@gemagomez1208](https://github.com/gemagomez1208)
