@@ -17,5 +17,5 @@ El objetivo final de este proyecto es desarrollar un menú que permita a los cli
 <img width="600" height="550" src="https://github.com/lazarocgc/LTSP-PI/assets/171928160/c75cd7a2-5cd8-4552-b054-1411498c1b9f">
 </p>
 <p align="center">
-<a href="https://github.com/lazarocgc/LTSP-PI/wiki">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/2Doc_Objetivos_Requisitos">Siguiente</a>
+<a href="https://github.com/lazarocgc/LTSP-PI/wiki">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/2Doc_Objetivos_Requisitos">Siguiente</a>
 </p>
