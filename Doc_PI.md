@@ -3,8 +3,8 @@
 ### Realizado por Lázaro Cardenete García Creus y Gema Gómez Salmerón - 3º OPD ASIR
 
 ## Índice de contenido
-1. [Introduccion]()
-2. [Objetivos y requisitos del proyecto]()
+1. [Introduccion](https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion)
+2. [Objetivos y requisitos del proyecto](https://github.com/lazarocgc/LTSP-PI/wiki/2Doc_Objetivos_Requisitos)
 3. [Estudio previo]() <br> 
     i. [Estado actual]()<br>
       ii. [Estudio de soluciones existentes]()
