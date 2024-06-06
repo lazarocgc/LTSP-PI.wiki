@@ -13,7 +13,5 @@
 * Creación de múltiples imágenes de distribución de Linux para acceso remoto a través del servidor.
 
 <p align="center">
-<a href="https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki">índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki">Siguiente</a> 
+<a href="https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/Doc_IP">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki">Siguiente</a> 
 </p>
-
-[Anterior](https://github.com/iesgrancapitan-proyectos/202021asir_junio-LTSP-pi-aquinteropdlt/wiki/1Doc_Introduccion) | [Índice](https://github.com/iesgrancapitan-proyectos/202021asir_junio-LTSP-pi-aquinteropdlt/wiki/Doc_PI) | [Siguiente](https://github.com/iesgrancapitan-proyectos/202021asir_junio-LTSP-pi-aquinteropdlt/wiki/3Doc_Estudio_previo)
