@@ -1,4 +1,4 @@
-WIKI PROYECTO INTEGRADO LTSP 
+# WIKI PROYECTO INTEGRADO LTSP 
 
 En la siguiente wiki podrás encontrar toda la información relacionada al Proyecto Integrado. Podrás encontrar desde la documentación oficial del proyecto como toda aquella información relacionada a los manuales asociados al mismo.
 
