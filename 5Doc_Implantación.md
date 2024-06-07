@@ -4,5 +4,5 @@
 4. [Operatoria del cliente]()
 
 <p align="center">
-<a href="https://github.com/lazarocgc/LTSP-PI/wiki/4.-Dise%C3%B1o">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice</a> | <a href="">Siguiente</a> 
+<a href="https://github.com/lazarocgc/LTSP-PI/wiki/4Doc_Dise%C3%B1o">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/6Doc_Recursos">Siguiente</a> 
 </p>
