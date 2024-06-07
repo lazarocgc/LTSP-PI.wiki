@@ -13,3 +13,9 @@ Para instalar LTSP vamos a seguir los siguientes pasos:
 1.2 Añadimos el repositorio: `add-apt-repository ppa:ltsp`
 
 1.3 Actualizamos los repositorios: `apt update`
+
+## 2. Instalar los paquetes en el servidor
+2.1 Instalamos los paquetes mediante el siguiente comando: <br>
+`apt install --install-recommends ltsp ltsp-binaries ipxe dnsmasq nfs-kernel-server openssh-server squashfs-tools ethtool net-tools epoptes`
+
+2.2 Añadimos al usuario al grupo: `gpasswd -a user epoptes`
