@@ -19,3 +19,7 @@ Para instalar LTSP vamos a seguir los siguientes pasos:
 `apt install --install-recommends ltsp ltsp-binaries ipxe dnsmasq nfs-kernel-server openssh-server squashfs-tools ethtool net-tools epoptes`
 
 2.2 Añadimos al usuario al grupo: `gpasswd -a user epoptes`
+
+<p align="center">
+<a href="https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/ConfiguracionServidor">Siguiente</a> 
+</p>
