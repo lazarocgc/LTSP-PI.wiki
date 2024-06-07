@@ -11,7 +11,7 @@
 4.  [Diseño]()<br> 
       i. [Diseño general]()<br> 
       ii. [Diseño detallado]()
-5. [Implantación]()<br> 
+5. [Implantación](https://github.com/lazarocgc/LTSP-PI/wiki/5Doc_Implantaci%C3%B3n)<br> 
 6. [Recursos]()<br> 
      i. [Herramientas hardware]() <br> 
      ii. [Herramientas software]()<br> 
