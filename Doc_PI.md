@@ -12,8 +12,14 @@
       i. [Diseño general]()<br> 
       ii. [Diseño detallado]()
 5. [Implantación](https://github.com/lazarocgc/LTSP-PI/wiki/5Doc_Implantaci%C3%B3n)<br> 
-6. [Recursos]()<br> 
+6. [Recursos](https://github.com/lazarocgc/LTSP-PI/wiki/6Doc_Recursos)<br> 
      i. [Herramientas hardware]() <br> 
      ii. [Herramientas software]()<br> 
      iii. [Personal]()<br> 
      iv. [Presupuesto]()<br> 
+7. [Conclusiones](https://github.com/lazarocgc/LTSP-PI/wiki/7Doc_Conclusiones)<br> 
+     i. [Grado de consecución de objetivos]() <br> 
+     ii. [Problemas encontrados]()<br> 
+     iii. [Mejoras futuras]()<br> 
+8. [Referencia/Bibliografia](https://github.com/lazarocgc/LTSP-PI/wiki/8Doc_Referencia_Bibliografia)
+9. [Anexos](https://github.com/lazarocgc/LTSP-PI/wiki/9Doc_Anexos)
