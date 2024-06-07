@@ -8,12 +8,11 @@
 3. [Estudio previo](https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo) <br> 
     i. [Estado actual]()<br>
       ii. [Estudio de soluciones existentes]()
-4. [Plan de trabajo]()
-5.  [Diseño]()<br> 
+4.  [Diseño]()<br> 
       i. [Diseño general]()<br> 
       ii. [Diseño detallado]()
-6. [Implantación]()<br> 
-7. [Recursos]()<br> 
+5. [Implantación]()<br> 
+6. [Recursos]()<br> 
      i. [Herramientas hardware]() <br> 
      ii. [Herramientas software]()<br> 
      iii. [Personal]()<br> 
