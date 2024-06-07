@@ -12,5 +12,5 @@ En el diseño, es evidente que el servidor está conectado a dos redes distintas
 * Cable Categoría 5e: Es un cable de par trenzado, clasificado como Categoría 5, que se utiliza para implementación CDDI, según el estándar EIA/TIA 568B. Puede funcionar a velocidades de hasta 1000 Mbps.
 
 <p align="center">
-<a href="[https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion">Anterior](https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion%22%3EAnterior)</a> | <a href="[https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice](https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI%22%3E%C3%8Dndice)</a> | <a href="[https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo">Siguiente](https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo%22%3ESiguiente)</a> 
+<a href="https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/5Doc_Implantaci%C3%B3n">Siguiente</a> 
 </p>
