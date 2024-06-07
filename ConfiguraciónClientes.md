@@ -1,0 +1,3 @@
+<p align="center">
+<a href="[https://github.com/lazarocgc/LTSP-PI/wiki/ConfiguracionServidor">Anterior](https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion%22%3EAnterior)</a> | <a href="[https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice](https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI%22%3E%C3%8Dndice)</a> | <a href="[https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo">Siguiente](https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo%22%3ESiguiente)</a> 
+</p>
