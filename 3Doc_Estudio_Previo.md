@@ -20,6 +20,10 @@ es un protocolo de administración remota que permite a los usuarios administrar
 * Solo permite consola de texto
 * Velocidad
 
+
+![image](https://github.com/lazarocgc/LTSP-PI/assets/171928160/7d459d47-6db3-4e68-a013-f4aa9f9a46ac)
+
+
 ## 3.2.2 Remote Desktop Protocol (RDP)
 Este es un protocolo propietario desarrollado por Microsoft, que facilita la comunicación y sincronización entre un terminal cliente (visualizando la información procesada recibida del servidor) y un servidor Windows (recibiendo datos ingresados ​​por el usuario desde el terminal a través de un mouse o teclado).
 
@@ -95,3 +99,18 @@ Thinstation es una implementación de sistema operativo Linux liviana y de códi
 * Sobrecarga de la red
 
 ![image](https://github.com/lazarocgc/LTSP-PI/assets/171928160/29cbe8c7-2cc5-4976-86d8-59f5640d579f)
+
+## 3.2.6 Linux Terminal Server Project (LTSP)
+Son un conjunto de aplicaciones de servidor que brindan la capacidad de ejecutar Linux en computadoras de bajo rendimiento o bajo costo, lo que permite reutilizar equipos obsoletos que ya no son adecuados para su uso con sistemas operativos modernos debido a sus altos requisitos de sistema.
+
+## Ventajas:
+
+* No necesita de sistema operativo instalado en disco duro local.
+* Bajo costo en equipos, un cliente cuesta alrededor de 100€.
+* Bajo costo de energía
+* La facilidad de mantenimiento es una ventaja notable de la computación en la nube, ya que los clientes experimentan menos fallas debido a los requisitos reducidos de hardware. Además, la instalación de nuevas aplicaciones se simplifica enormemente, ya que se pueden implementar fácilmente en el servidor, eliminando la necesidad de múltiples instalaciones de hardware.
+* La facilidad de reemplazo de hardware es una ventaja significativa de la computación en la nube, ya que los clientes no contienen ninguna configuración o instalación de software, lo que simplifica el proceso de actualización o reemplazo de componentes de hardware.
+* La implementación del LTSP es sencilla e implica instalar un servidor GNU/Linux y configurar los paquetes necesarios. El siguiente paso es conectar los clientes a la red y hacer que arranquen desde la red utilizando el protocolo PXE.
+* La implementación del LTSP no se limita a ejecutar computadoras sin discos. Puede configurar una red que permita que computadoras sin discos, computadoras con discos y computadoras con Windows se conecten a través de Samba. Un servidor puede manejar todas estas funciones.
+* Estabilidad y seguridad
+* Es gratuita
