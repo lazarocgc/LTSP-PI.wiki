@@ -5,7 +5,7 @@
 ## Índice de contenido
 1. [Introduccion](https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion)
 2. [Objetivos y requisitos del proyecto](https://github.com/lazarocgc/LTSP-PI/wiki/2Doc_Objetivos_Requisitos)
-3. [Estudio previo]() <br> 
+3. [Estudio previo](https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo) <br> 
     i. [Estado actual]()<br>
       ii. [Estudio de soluciones existentes]()
 4. [Plan de trabajo]()
