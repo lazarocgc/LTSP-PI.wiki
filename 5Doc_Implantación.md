@@ -1,5 +1,5 @@
 1. [Instalación del Servidor]()
-2. [Configuración del Servidor]()
+2. [Configuración del Servidor](https://github.com/lazarocgc/LTSP-PI/wiki/ConfiguracionServidor)
 3. [Configuración de los clientes]()
 4. [Operatoria del cliente]()
 
