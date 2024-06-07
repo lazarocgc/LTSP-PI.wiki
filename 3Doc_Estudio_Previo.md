@@ -114,3 +114,13 @@ Son un conjunto de aplicaciones de servidor que brindan la capacidad de ejecutar
 * La implementación del LTSP no se limita a ejecutar computadoras sin discos. Puede configurar una red que permita que computadoras sin discos, computadoras con discos y computadoras con Windows se conecten a través de Samba. Un servidor puede manejar todas estas funciones.
 * Estabilidad y seguridad
 * Es gratuita
+
+## Desventajas:
+
+* Punto crítico de fallo: si el servidor deja de funcionar, se pierde todo el acceso del cliente.
+* El tiempo de inactividad del servidor afecta el acceso al sistema operativo y a los datos del usuario.
+* Coste del servidor: Implicaciones financieras del mantenimiento del servidor.
+* Mayor vulnerabilidad del sistema: un fallo del servidor podría comprometer los datos del usuario, lo que requeriría medidas de seguridad proactivas.
+* Sobrecarga de la red: La red debe tener una arquitectura que admita el tráfico procedente de terminales ligeras.
+* Uso exclusivo del cliente Linux: la compatibilidad está limitada a clientes basados ​​en Linux.
+* Fallos heredados: Cualquier mal funcionamiento del servidor podría provocar que todos los clientes fallen.
