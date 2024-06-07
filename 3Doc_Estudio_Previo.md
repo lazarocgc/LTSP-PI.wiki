@@ -128,5 +128,5 @@ Son un conjunto de aplicaciones de servidor que brindan la capacidad de ejecutar
 ![image](https://www.xarcom.net/blog/wp-content/uploads/2009/08/ltsp_bg.jpg)
 
 <p align="center">
-<a href="https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo">Siguiente</a> 
+<a href="https://github.com/lazarocgc/LTSP-PI/wiki/1Doc_Introduccion">Anterior</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/Doc_PI">Índice</a> | <a href="https://github.com/lazarocgc/LTSP-PI/wiki/4Doc_Dise%C3%B1o">Siguiente</a> 
 </p>
