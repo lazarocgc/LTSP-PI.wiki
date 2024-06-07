@@ -8,7 +8,7 @@
 3. [Estudio previo](https://github.com/lazarocgc/LTSP-PI/wiki/3Doc_Estudio_Previo) <br> 
     i. [Estado actual]()<br>
       ii. [Estudio de soluciones existentes]()
-4.  [Diseño]()<br> 
+4.  [Diseño](https://github.com/lazarocgc/LTSP-PI/wiki/4Doc_Diseño)<br> 
       i. [Diseño general]()<br> 
       ii. [Diseño detallado]()
 5. [Implantación](https://github.com/lazarocgc/LTSP-PI/wiki/5Doc_Implantaci%C3%B3n)<br> 
@@ -21,5 +21,5 @@
      i. [Grado de consecución de objetivos]() <br> 
      ii. [Problemas encontrados]()<br> 
      iii. [Mejoras futuras]()<br> 
-8. [Referencia/Bibliografia](https://github.com/lazarocgc/LTSP-PI/wiki/8Doc_Referencia_Bibliografia)
+8. [Referencia/Bibliografia](https://github.com/lazarocgc/LTSP-PI/wiki/8Doc_Referecia_Bibliografia)
 9. [Anexos](https://github.com/lazarocgc/LTSP-PI/wiki/9Doc_Anexos)
