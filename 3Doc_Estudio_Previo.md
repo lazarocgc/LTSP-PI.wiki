@@ -124,3 +124,5 @@ Son un conjunto de aplicaciones de servidor que brindan la capacidad de ejecutar
 * Sobrecarga de la red: La red debe tener una arquitectura que admita el tráfico procedente de terminales ligeras.
 * Uso exclusivo del cliente Linux: la compatibilidad está limitada a clientes basados ​​en Linux.
 * Fallos heredados: Cualquier mal funcionamiento del servidor podría provocar que todos los clientes fallen.
+
+![image](https://www.xarcom.net/blog/wp-content/uploads/2009/08/ltsp_bg.jpg)
