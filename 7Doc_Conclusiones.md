@@ -61,12 +61,13 @@ Tras esto también comprobamos las dependencias de cada servicio con el siguient
 También usamos el comando `sudo journalctl -xe` para ver de forma más detallada. Las opciones que tenemos como por ejemplo el "-x" añade contexto adicional a los mensajes de registro y el "-e" salta directamente al final del registro para ver los mensajes más reciente.
 
 ### Solución adoptada
-Tras revisar y cambiar diferentes ficheros e incluso reinstalando de 0 los servicios, conseguimos que funcionase y tuviera las dependencias y todo actualizado. Hicimos uso de los comandos 
+Tras revisar y cambiar diferentes ficheros e incluso reinstalando de 0 los servicios, conseguimos que funcionase, pero esta vez fue en la máquina nueva que tuvimos que usar ya que nuestro primer servidor murió. Ahi ya si que hicimos que funcionase y tuviera las dependencias y todo actualizado. Hicimos uso de los siguientes comandos para instalarlo y posteriormente instalarlo.
 ```
 sudo apt update
 sudo apt install nfs-kernel-server
 ```
-Y también configuramos los directorios a compartir y ajustando su uso a nuestras necesidades.
+### 7.2.4. Error crítico de Servidor.
+Hemos tenido uno de los peores errores que nos hemos podido encontrar 
 
 
 
