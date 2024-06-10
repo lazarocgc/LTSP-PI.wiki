@@ -4,6 +4,10 @@ En el diseño, es evidente que el servidor está conectado a dos redes distintas
 
 # 4.2 Diseño Detallado
 
+
+![detallado](https://github.com/lazarocgc/LTSP-PI/assets/171928160/9f701d2c-4cb1-45e8-a207-9cc0c48e22ec)
+
+
 * El servidor LTSP: este componente es responsable de almacenar imágenes y archivos para clientes ligeros. Tiene instalados los paquetes necesarios para el funcionamiento LTSP, así como Virtual Box para crear imágenes de sistemas operativos diferentes al del servidor. 
 * El Cliente ligero: Es un dispositivo cliente que carece de disco duro, arranca desde una imagen proporcionada por el servidor a través de la red y guarda sus archivos en el mismo servidor. 
 * El Cliente Pesado: Es un dispositivo cliente que posee su propio disco duro y utiliza servicios como DHCP y DNS, entre otros. 
