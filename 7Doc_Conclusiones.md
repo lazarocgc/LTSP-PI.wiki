@@ -35,14 +35,38 @@ Tras tener los clientes operativos y el servidor configurado en red nos pasó qu
 `sha256sum /home/user/downloads/ubuntu-22.04.4-live-server-amd64.iso` <br>
 Tras comprobarlo vimos que estaba bien y que la descarga no estaba corrupta.
 
-
 * Solución 2: Después intentamos cambiar la ruta de montaje de la iso con una ubicación diferente a la anteriormente usada: `sudo mount -o loop ubuntu-22.04.4-live-server-amd64.iso /media/opd/"`. <br>
 Pero de igual forma nos seguía dando error.
 
 ### Solución adoptada
 Tras varios problemas por el camino, tuvimos que rehacer el servidor entero, ya que de un día para otro dejo de funcionar y ni si quiera encendía. Tras intentar varias soluciones tuvimos que rehacer el servidor de 0 y esta vez usamos un Ubuntu cliente el cual configuramos y convertimos en servidor. A la hora de intentar montar esta vez la imagen ya no nos dio problemas.
 
+### 7.2.3. Problemas de dependencias con el servicio NFS.
+Tras intentar configurar el servicio NFS el cual necesitaremos ya que hace que un cliente pueda acceder a archivos compartidos en una red y gracias a esto poder ejecutar LTSP, usaremos y compartiremos ciertos recursos y configuraciones entre el servidor y los clientes con NFS. Nuestro problema fue que no podíamos hacer uso del servicio ya que al instalarse no descargó o no tenía todas las librerías y dependencias que necesitaba. El error:
+```
+The job identifier is 489 and the job result is dependency.
+Jun 05 13:52:16 us-gema systemd[1]: nfs-server.service: Job nfs-server.service/start failed with result 'dependency'.
+Jun 05 13:52:16 us-gema systemd[1]: nfs-mountd.service: Job nfs-mountd.service/start failed with result 'dependency'.
+Jun 05 13:52:16 us-gema sudo[841]: pam_unix(sudo:session): session closed for user root
+```
 
+### Posibles soluciones
+Lo primero verificar el estado de los servicios que nos dan error. Lo haremos mediante los comandos: <br>
+`sudo systemctl status nfs-server` `sudo systemctl status nfs-mountd`
+
+Tras esto también comprobamos las dependencias de cada servicio con el siguiente comando : <br>
+`sudo systemctl show -p Wants nfs-server`
+`sudo systemctl show -p Wants nfs-mountd`
+
+También usamos el comando `sudo journalctl -xe` para ver de forma más detallada. Las opciones que tenemos como por ejemplo el "-x" añade contexto adicional a los mensajes de registro y el "-e" salta directamente al final del registro para ver los mensajes más reciente.
+
+### Solución adoptada
+Tras revisar y cambiar diferentes ficheros e incluso reinstalando de 0 los servicios, conseguimos que funcionase y tuviera las dependencias y todo actualizado. Hicimos uso de los comandos 
+```
+sudo apt update
+sudo apt install nfs-kernel-server
+```
+Y también configuramos los directorios a compartir y ajustando su uso a nuestras necesidades.
 
 
 
