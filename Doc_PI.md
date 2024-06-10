@@ -1,4 +1,4 @@
-# Módulo de Proyecto Integrado - Curso 2020/2021
+# Módulo de Proyecto Integrado - Curso 2023/2024
 ## Proyecto: Servidor de terminales con Linux Terminal Server Project (LTSP)
 ### Realizado por Lázaro Cardenete García Creus y Gema Gómez Salmerón - 3º OPD ASIR
 
