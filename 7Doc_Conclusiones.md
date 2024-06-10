@@ -9,10 +9,34 @@
 | Uso de software libre para ahorrar costes | Terminado, utilizado software Linux |
 | Estudio e implementación de una solución <br> mediante software libre para ahorrar costes	 | Terminado, utilizado la solución LTSP |
 | Posibilidad de que equipos con un hardware mínimo <br> puedan abrir sesiones remotas | Terminado, equipos con un mínimo de procesador Pentium Pro o superior, <br> tarjeta de red de 100 MB/s y RAM entre 512 MB a 2 GB dependiendo <br> del sistema elegido en el menu de iPXE |
-|Abrir una sesión remota y elegir una distribución <br> Linux de entre varias posibilidades	| Terminado, se puede abrir sesiones <br> en diferentes distribuciones de Linux
-|
+|Abrir una sesión remota y elegir una distribución <br> Linux de entre varias posibilidades	| Terminado, se puede abrir sesiones <br> en diferentes distribuciones de Linux|
 
 ## 7.2.- Problemas encontrados
+### 7.2.1. Arranque cliente ligero
+Al principio de la práctica tras tener configurado los clientes y el servidor para tener conexión entre sí, el cliente ligero cada vez que se iniciaba se le borraba de forma automática la configuración de red que tenía puesta desde un principio. <br>
+<image src="https://github.com/lazarocgc/LTSP-PI/assets/171928160/8b83b189-53b5-4983-94d6-0f71d1362914" width="666" height="412px"> 
+### Posibles soluciones
+Configurar un script para que al arrancar tenga de manera automática la configuración de red.
+Para ello tras buscar información encontramos que podemos hacerlo mediante un script que se tiene que crear en el servidor el cual se guarda en la ruta:
+`/etc/dnsmasq.conf` </br>
+Dentro usamosla siguiente configuración:<br>
+<image src="https://github.com/lazarocgc/LTSP-PI/assets/171928160/c32451a9-a526-4922-a528-a20540783866" width="auto" height="auto"> </br></br>
+
+
+Con esta configuración lo que hará el cliente será adaptar la configuración que tiene con la anteriormente configurada arriba, para estar dentro de la misma red y pueda conectarse con el servidor.
+### Configuración adoptada
+Intentamos buscar soluciones alternativas pero la más práctica y la que más nos gustó fue la anteriormente explicada.
+
+# boot config for BIOS systems
+dhcp-match=set:bios-x86,option:client-arch,0
+dhcp-boot=tag:bios-x86,firmware/ipxe.pxe
+
+# boot config for UEFI systems
+dhcp-match=set:efi-x86_64,option:client-arch,7
+dhcp-match=set:efi-x86_64,option:client-arch,9
+dhcp-boot=tag:efi-x86_64,firmware/ipxe.efi`
+
+
 
 ## 7.3 Mejoras futuras
 
