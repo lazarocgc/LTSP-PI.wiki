@@ -22,11 +22,31 @@ Para ello tras buscar información encontramos que podemos hacerlo mediante un s
 Dentro usamosla siguiente configuración:<br>
 <image src="https://github.com/lazarocgc/LTSP-PI/assets/171928160/c32451a9-a526-4922-a528-a20540783866" width="auto" height="auto"> </br></br>
 
-
-Con esta configuración lo que hará el cliente será adaptar la configuración que tiene con la anteriormente configurada arriba, para estar dentro de la misma red y pueda conectarse con el servidor.
+Con esta configuración lo que hará el cliente será adaptar la configuración que tiene con la anteriormente configurada arriba, para estar dentro de la misma red y pueda conectarse con el servidor. Además también configura el cliente para que pueda arrancar a través de la red (PXE boot) usando LTSP (Linux Terminal Server Project). De igual forma, dependiendo de su arquitectura (BIOS o UEFI), se les proporcionará el archivo de arranque adecuado (iPXE para BIOS y EFI para UEFI) desde el servidor TFTP.
 ### Configuración adoptada
 Intentamos buscar soluciones alternativas pero la más práctica y la que más nos gustó fue la anteriormente explicada.
 
+
+### 7.2.2. Montaje fallido: operación no permitida.
+Tras tener los clientes operativos y el servidor configurado en red nos pasó que a la hora de terminar de configurar iPXE no nos permitía montar la iso que queríamos usar para LTSP. Era a la hora de ejecutar el comando `sudo mount -o loop ubuntu-22.04.4-live-server-amd64.iso /mnt`.
+
+### Posibles soluciones
+* Solución 1:Lo primero fue asegurarse de que la imagen ISO no está dañada. Para ello verificamos la suma de de la ISO mediante el siguiente comando:
+`sha256sum /home/user/downloads/ubuntu-22.04.4-live-server-amd64.iso` <br>
+Tras comprobarlo vimos que estaba bien y que la descarga no estaba corrupta.
+
+
+* Solución 2: Después intentamos cambiar la ruta de montaje de la iso con una ubicación diferente a la anteriormente usada: `sudo mount -o loop ubuntu-22.04.4-live-server-amd64.iso /media/opd/"`. <br>
+Pero de igual forma nos seguía dando error.
+
+### Solución adoptada
+Tras varios problemas por el camino, tuvimos que rehacer el servidor entero, ya que de un día para otro dejo de funcionar y ni si quiera encendía. Tras intentar varias soluciones tuvimos que rehacer el servidor de 0 y esta vez usamos un Ubuntu cliente el cual configuramos y convertimos en servidor. A la hora de intentar montar esta vez la imagen ya no nos dio problemas.
+
+
+
+
+
+### ----------------------------------------------------------------------------------------------------------------------
 # boot config for BIOS systems
 dhcp-match=set:bios-x86,option:client-arch,0
 dhcp-boot=tag:bios-x86,firmware/ipxe.pxe
