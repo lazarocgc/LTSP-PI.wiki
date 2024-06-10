@@ -75,7 +75,7 @@ Los archivos *ipxe.pxe, undionly.kpxe, undionly.kkpxe, and undionly.kkkpxe* son 
 
 Para que PXE arranque, necesitaremos un servidor DHCP y TFTP ejecutándose. En este caso, usaremos *dnsmasq*.
 
-sudo apt install dnsmasq -y
+`sudo apt install dnsmasq -y`
 
 Crearemos un nuevo archivo de configuración para dnsmasq. Renombramos el original `/etc/dnsmasq.conf` a `/etc/dnsmasq.conf.backup` de la siguiente manera:
 
@@ -163,7 +163,7 @@ Para copiar los contenidos de la ISO, ejecutamos rsync de la siguiente manera:
 
 Desmontamos la imagen de Ubuntu 22.04 LTS de '/mnt':
 
-sudo umount /mnt
+`sudo umount /mnt`
 
 Creamos el archivo de configuración `/pxeboot/config/boot.ipxe`:
 
