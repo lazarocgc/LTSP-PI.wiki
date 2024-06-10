@@ -67,11 +67,8 @@ sudo apt update
 sudo apt install nfs-kernel-server
 ```
 ### 7.2.4. Error crítico de Servidor.
-Hemos tenido uno de los peores errores que nos hemos podido encontrar 
+Hemos tenido uno de los peores errores que nos hemos podido encontrar. Un día cuando estabamos configurando el Servidor al reiniciarse dejó de funcionar sin razón alguna. Dejó de iniciarse y no podíamos ni acceder a la shell, ni ejecutar nada. Quedó totalmente fuera de servicio y tuvimos que reinstalar todo de cero.
 
-
-
-### ----------------------------------------------------------------------------------------------------------------------
 # boot config for BIOS systems
 dhcp-match=set:bios-x86,option:client-arch,0
 dhcp-boot=tag:bios-x86,firmware/ipxe.pxe
