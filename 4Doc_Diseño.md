@@ -5,7 +5,8 @@ En el diseño, es evidente que el servidor está conectado a dos redes distintas
 # 4.2 Diseño Detallado
 
 
-![detallado](https://github.com/lazarocgc/LTSP-PI/assets/171928160/9f701d2c-4cb1-45e8-a207-9cc0c48e22ec)
+![Sin título](https://github.com/lazarocgc/LTSP-PI/assets/171928160/5a95aaca-96dc-493e-9af7-3bc8f0bd96b1)
+
 
 
 * El servidor LTSP: este componente es responsable de almacenar imágenes y archivos para clientes ligeros. Tiene instalados los paquetes necesarios para el funcionamiento LTSP, así como Virtual Box para crear imágenes de sistemas operativos diferentes al del servidor. 
