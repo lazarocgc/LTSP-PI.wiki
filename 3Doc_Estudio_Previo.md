@@ -5,7 +5,7 @@ En la actualidad existen numerosas soluciones, distintas herramientas y servicio
 # 3.2 Estudio de soluciones existentes
 ## 3.2.1 SSH
 
-es un protocolo de administración remota que permite a los usuarios administrar y modificar sus servidores remotos a través de Internet a mediante un mecanismo de autenticación.
+Es un protocolo de administración remota que permite a los usuarios administrar y modificar sus servidores remotos a través de Internet a mediante un mecanismo de autenticación.
 
 ### Ventajas:
 
