@@ -1,5 +1,5 @@
 # Introducción
-¡La finalidad de este manual es mostrar como instalar LTSP. Se a continuación mostrará como configurar el servidor, clientes y demás elementos necesarios para ello.
+La finalidad de este manual es mostrar como instalar LTSP. Se a continuación mostrará como configurar el servidor, clientes y demás elementos necesarios para ello.
 
 Para ello primero instalamos Ubuntu 20.04 LTS en nuestro servidor.
 
