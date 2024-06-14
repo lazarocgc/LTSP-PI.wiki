@@ -28,7 +28,7 @@ Para crear todos los directorios requeridos en un solo comando, ejecutamos:
 
 `sudo mkdir -pv /pxeboot/{config,firmware,images}`
 
-## Descar el código fuente de iPXE y compilación en Ubuntu 22.04
+## Descargar el código fuente de iPXE y compilación en Ubuntu 22.04
 
 Estos pasos los haremos en nuestra carpeta de `\home\$USER`, lo último será moverlo todo a los directorios creados en el paso anterior.
 
